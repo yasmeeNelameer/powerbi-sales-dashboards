@@ -1,0 +1,142 @@
+Product_Id	Product_name	Retail_price	Cost_price	Color	Category	Sub_category				
+1	Hydration Backpack	475.4	8.8	Red	Sports & Outdoors	Camping & Hiking				Red
+2	Ultra-Premium Blender	959.75	318.42	Blue	Home Appliances	Kitchen Appliances				Blue
+3	Eco-Friendly Yoga Mat	706.44	163.57	Green	Sports & Outdoors	Yoga Equipment				Green
+4	Noise-Cancelling Headphones	743.72	285.86	Yellow	Electronics	Audio Devices				Yellow
+5	Smart Thermostat	501	332.52	Orange	Home Improvement	Energy Management				Orange
+6	Organic Cat Food	840.64	10.83	Purple	Pet Supplies	Cat Food				Purple
+7	Bluetooth Speaker	188.81	468.82	Pink	Electronics	Audio Devices				Pink
+8	High-Performance Laptop	196.88	488.74	Red	Electronics	Computers				
+9	Vegan Protein Powder	125.02	74.91	Blue	Health & Wellness	Nutritional Supplements				
+10	Running Shoes	852.18	27.22	Green	Sports & Outdoors	Footwear				
+11	Double-Walled Water Bottle	390.64	49.22	Yellow	Sports & Outdoors	Hydration				
+12	Electric Toothbrush	783.84	245.03	Orange	Personal Care	Oral Care				
+13	Gaming Console	342.34	339.88	Purple	Electronics	Gaming				
+14	Wireless Charging Pad	845.84	486.46	Pink	Electronics	Mobile Accessories				
+15	Weighted Blanket	0.91	163.59	Red	Home & Kitchen	Bedding				
+16	Aromatherapy Diffuser	17.32	191.83	Blue	Home & Kitchen	Home Fragrance				
+17	4K Smart TV	823.43	97.75	Green	Electronics	Televisions				
+18	Portable Power Bank	175.77	106.45	Yellow	Electronics	Mobile Accessories				
+19	Organic Baby Food	241.4	119.53	Orange	Baby Products	Baby Food				
+20	Recycled Paper Notebook	722.63	425.59	Purple	Office Supplies	Stationery				
+21	Electric Scooter	151.71	437.48	Pink	Sports & Outdoors	Transportation				
+22	Water-Resistant Jacket	805.47	441.04	Red	Clothing	Outerwear				
+23	Smart Home Security System	245.5	484.87	Blue	Home Improvement	Security & Surveillance				
+24	LED Desk Lamp	52.18	227.95	Green	Home & Kitchen	Lighting				
+25	Leather Wallet	750.65	84.17	Yellow	Fashion	Accessories				
+26	Fitness Tracker	658.49	45.46	Orange	Electronics	Wearable Technology				
+27	Solar-Powered Lantern	6.3	85.75	Purple	Sports & Outdoors	Camping & Hiking				
+28	Organic Dog Treats	89.78	315.4	Pink	Pet Supplies	Dog Food				
+29	Home Espresso Machine	870.79	378.73	Red	Home Appliances	Kitchen Appliances				
+30	Electric Bike	363.49	92.56	Blue	Sports & Outdoors	Transportation				
+31	Digital SLR Camera	13.07	21.53	Green	Electronics	Photography Equipment				
+32	Anti-Aging Serum	408.49	134.57	Yellow	Beauty	Skincare				
+33	Bamboo Toothbrush	781.17	56.64	Orange	Personal Care	Oral Care				
+34	Meditation Cushion	390.08	22.61	Purple	Health & Wellness	Mindfulness				
+35	Stainless Steel Cookware Set	743.05	5.43	Pink	Home & Kitchen	Cookware				
+36	Virtual Reality Headset	94.19	374.7	Red	Electronics	Gaming				
+37	Smart Light Bulbs	885.11	316.19	Blue	Home Improvement	Smart Home				
+38	Adjustable Dumbbells	255.91	424.03	Green	Sports & Outdoors	Fitness Equipment				
+39	All-Natural Deodorant	898.1	166.04	Yellow	Personal Care	Body Care				
+40	Travel Backpack	863.43	308.74	Orange	Luggage & Travel	Backpacks				
+41	Essential Oil Blends	900.17	146.58	Purple	Health & Wellness	Aromatherapy				
+42	Robot Vacuum Cleaner	423.33	492.5	Pink	Home Appliances	Cleaning Appliances				
+43	Smartwatch	773.35	285.64	Red	Electronics	Wearable Technology				
+44	Instant Pot	671.92	322.64	Blue	Home & Kitchen	Kitchen Appliances				
+45	Collapsible Water Bottle	831.71	461.6	Green	Sports & Outdoors	Hydration				
+46	LED Strip Lights	719.22	473.31	Yellow	Home Improvement	Lighting				
+47	Eco-Friendly Laundry Detergent	869.57	8.99	Orange	Home & Kitchen	Cleaning Supplies				
+48	Smart Lock	770.29	6.85	Purple	Home Improvement	Security & Surveillance				
+49	Pet GPS Tracker	290.27	139.15	Pink	Pet Supplies	Tracking Devices				
+50	Ultrasonic Jewelry Cleaner	463.23	172.23	Red	Personal Care	Accessories Care				
+51	Car Dash Camera	266.2	434.05	Blue	Electronics	Automotive				
+52	3D Printer	28.49	93.75	Green	Electronics	Printing				
+53	Smart Scale	975.48	358.93	Yellow	Health & Wellness	Fitness Tracking				
+54	Noise Machine	325.84	353.92	Orange	Health & Wellness	Sleep Aids				
+55	Reusable Shopping Bags	966.19	373.87	Purple	Home & Kitchen	Storage & Organization				
+56	Wireless Earbuds	170.72	283.33	Pink	Electronics	Audio Devices				
+57	Adjustable Standing Desk	196.48	183.5	Red	Office Furniture	Desks				
+58	UV Sanitizer Box	989.67	50.43	Blue	Home & Kitchen	Cleaning Supplies				
+59	Digital Art Tablet	53.7	451.1	Green	Electronics	Creative Tools				
+60	Eco-Friendly Straws	655.12	434.97	Yellow	Home & Kitchen	Dining Accessories				
+61	Smart Baby Monitor	842.62	144.78	Orange	Baby Products	Baby Safety				
+62	Water Filter Pitcher	164.89	99.56	Purple	Home & Kitchen	Water Filtration				
+63	Solar Garden Lights	689.18	377.46	Pink	Home Improvement	Outdoor Lighting				
+64	Wireless Security Camera	215.62	464.2	Red	Home Improvement	Security & Surveillance				
+65	Running Belt	638.91	16.96	Blue	Sports & Outdoors	Accessories				
+66	Hot Air Popcorn Maker	781.26	46.34	Green	Home & Kitchen	Kitchen Appliances				
+67	Ergonomic Office Chair	944.02	277.79	Yellow	Office Furniture	Chairs				
+68	Silicone Baking Mats	373.01	255.44	Orange	Home & Kitchen	Bakeware				
+69	Air Purifier	288.88	407.37	Purple	Home Appliances	Air Quality				
+70	Beard Grooming Kit	105.81	162.77	Pink	Beauty	Men's Care				
+71	Portable Camping Stove	41.54	1.54	Red	Sports & Outdoors	Camping & Hiking				
+72	Cordless Drill	770.07	166.73	Blue	Home Improvement	Tools				
+73	Blue Light Blocking Glasses	825.33	353.19	Green	Health & Wellness	Eye Care				
+74	Smart Doorbell	313.13	91.15	Yellow	Home Improvement	Security & Surveillance				
+75	Hydroponic Garden Kit	362.57	290.52	Orange	Home & Kitchen	Gardening				
+76	Kids' Educational Tablet	573.02	89.24	Purple	Electronics	Learning Devices				
+77	Faux Fur Throw Blanket	591.89	194.68	Pink	Home & Kitchen	Bedding				
+78	Foldable Exercise Bike	299.87	483.67	Red	Sports & Outdoors	Fitness Equipment				
+79	Smart Coffee Mug	235.16	59.31	Blue	Home & Kitchen	Drinkware				
+80	Digital Meat Thermometer	351.74	195.24	Green	Home & Kitchen	Cooking Gadgets				
+81	Solar Charger	195.41	190.24	Yellow	Electronics	Power Accessories				
+82	Compact Binoculars	578.42	392.59	Orange	Sports & Outdoors	Outdoor Gear				
+83	Fitness Resistance Bands	806.2	370.5	Purple	Sports & Outdoors	Fitness Equipment				
+84	Adjustable Laptop Stand	588.24	238.4	Pink	Office Supplies	Desk Accessories				
+85	Essential Oil Diffuser Bracelets	223.35	239.63	Red	Health & Wellness	Jewelry				
+86	Inflatable Kayak	219.07	273.54	Blue	Sports & Outdoors	Water Sports				
+87	Smart Air Conditioner	110.41	332.27	Green	Home Appliances	Climate Control				
+88	Touchless Soap Dispenser	963.86	291.9	Yellow	Home & Kitchen	Bathroom Accessories				
+89	Digital Picture Frame	508.86	327.18	Orange	Electronics	Home D?cor				
+90	Camping Hammock	549.78	32.46	Purple	Sports & Outdoors	Camping & Hiking				
+91	Waterproof Action Camera	284.94	148.36	Pink	Electronics	Photography Equipment				
+92	Glass Food Storage Containers	911.17	427.81	Red	Home & Kitchen	Kitchen Storage				
+93	Wine Decanter	745.31	284.73	Blue	Home & Kitchen	Drinkware				
+94	Key Finder	688.03	388.03	Green	Electronics	Tracking Devices				
+95	Baby Carrier	980.4	419.42	Yellow	Baby Products	Baby Gear				
+96	UV Phone Sanitizer	994.81	286.85	Orange	Electronics	Cleaning Devices				
+97	Travel Pillow	417.04	94.03	Purple	Luggage & Travel	Travel Accessories				
+98	Cocktail Shaker Set	564.61	194.98	Pink	Home & Kitchen	Bar Tools				
+99	Thermal Imaging Camera	222.77	159.99	Red	Electronics	Diagnostic Tools				
+100	Dog Training Collar	892.15	300.04	Blue	Pet Supplies	Dog Training				
+101	Immersion Blender	816.53	369.12	Green	Home & Kitchen	Kitchen Appliances				
+102	Electric Pressure Washer	93.93	184.18	Yellow	Home Improvement	Cleaning Equipment				
+103	Weighted Hula Hoop	380.56	343.99	Orange	Sports & Outdoors	Fitness Equipment				
+104	E-Reader	393.62	108.85	Purple	Electronics	Reading Devices				
+105	Memory Foam Mattress Topper	83.88	380.39	Pink	Home & Kitchen	Bedding				
+106	Noise Isolating Earplugs	979.85	258.56	Red	Health & Wellness	Sleep Aids				
+107	LED Flashlight	513.31	465.03	Blue	Sports & Outdoors	Outdoor Gear				
+108	Leather Briefcase	173.82	11.97	Green	Fashion	Accessories				
+109	Reusable Sandwich Bags	894.97	290.42	Yellow	Home & Kitchen	Kitchen Storage				
+110	Slow Cooker	889.93	429.42	Orange	Home & Kitchen	Kitchen Appliances				
+111	Silicone Ice Cube Trays	531.3	303.79	Purple	Home & Kitchen	Kitchen Tools				
+112	Portable Fire Pit	334.33	472.9	Pink	Sports & Outdoors	Camping & Hiking				
+113	Smart Light Switch	622.5	414.49	Red	Home Improvement	Smart Home				
+114	Bamboo Charcoal Air Purifier	251.5	375.02	Blue	Home & Kitchen	Air Quality				
+115	Cat Scratching Post	599.64	133.93	Green	Pet Supplies	Cat Furniture				
+116	Stainless Steel Lunch Box	485.75	445.35	Yellow	Home & Kitchen	Food Storage				
+117	Rechargeable Hand Warmer	345.65	449.93	Orange	Sports & Outdoors	Outdoor Gear				
+118	Running Headlamp	623.75	41.67	Purple	Sports & Outdoors	Outdoor Gear				
+119	Organic Shampoo Bar	978.44	130.93	Pink	Personal Care	Hair Care				
+120	Electric Wok	730.88	164.64	Red	Home & Kitchen	Kitchen Appliances				
+121	DIY Craft Kit	98.12	330.14	Blue	Arts & Crafts	Craft Supplies				
+122	Folding Utility Wagon	320.81	178.39	Green	Sports & Outdoors	Outdoor Gear				
+123	Electric Grill	903.45	392.67	Yellow	Home & Kitchen	Kitchen Appliances				
+124	Smart Pet Feeder	799.99	427.88	Orange	Pet Supplies	Pet Feeding				
+125	Aromatherapy Shower Steamers	868.5	214.05	Purple	Personal Care	Bath Products				
+126	Windproof Travel Umbrella	446.51	458.48	Pink	Luggage & Travel	Travel Accessories				
+127	Wireless Video Doorbell	821.28	497.9	Red	Home Improvement	Security & Surveillance				
+128	Smart Home Hub	879.98	434.95	Blue	Electronics	Smart Home				
+129	Car Air Purifier	419.6	87.23	Green	Automotive	Car Accessories				
+130	Motion Sensor Night Light	5.45	181.51	Yellow	Home Improvement	Lighting				
+131	Waterproof Bluetooth Speaker	70.44	458.39	Orange	Electronics	Audio Devices				
+132	Baby Stroller	279.47	5.49	Purple	Baby Products	Baby Gear				
+133	Compact Air Fryer	959.42	151.39	Pink	Home & Kitchen	Kitchen Appliances				
+134	Multi-Tool Pocket Knife	532.79	415.36	Red	Sports & Outdoors	Outdoor Gear				
+135	Electric Wine Opener	116.7	99.74	Blue	Home & Kitchen	Bar Tools				
+136	Vacuum Sealer Machine	236.92	171.28	Green	Home & Kitchen	Kitchen Appliances				
+137	Ceramic Space Heater	610.58	102.62	Yellow	Home Appliances	Climate Control				
+138	Solar Water Heater	111.96	254.76	Orange	Home Improvement	Energy Solutions				
+139	UV Light Sanitizer Wand	338.44	197.64	Purple	Personal Care	Hygiene Products				
+140	Dog Backpack	421.03	257.2	Pink	Pet Supplies	Dog Gear				
+141	Digital Drawing Tablet	341.83	185.47	Red	Electronics	Creative Tools				

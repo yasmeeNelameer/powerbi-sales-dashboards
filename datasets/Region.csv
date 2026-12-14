@@ -1,0 +1,16 @@
+﻿RegionID,Store_type,Country,State/Region,Sales_type
+1,Supermarket,Egypt,Cairo,Retail
+2,Supermarket,Saudi Arabia,Riyadh,Wholesale
+3,Convenience Store,France,Paris,Retail
+4,Supermarket,UK,London,Retail
+5,Convenience Store,UK,Manchester,Wholesale
+6,Convenience Store,France,Marseille,Retail
+7,Supermarket,Japan,Tokyo,Wholesale
+8,Convenience Store,France,Lyon,Retail
+9,Supermarket,Saudi Arabia,Jeddah,Retail
+10,Supermarket,Saudi Arabia,Mecca,Retail
+11,Supermarket,US,New York,Retail
+12,Supermarket,Egypt,Alexandria,Retail
+13,Supermarket,France,Nice,Retail
+14,Convenience Store,France,Bordeaux,Retail
+15,Supermarket,US,Los Angeles,Retail
